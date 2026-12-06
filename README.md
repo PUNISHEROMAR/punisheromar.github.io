@@ -1,13 +1,12 @@
 # Omar Al-Sharqawi — Data Analyst
 
-Personal portfolio website: **https://punisheromar.github.io**
+Portfolio website: **https://punisheromar.github.io**
 
-Information Systems student at Delta University for Science and Technology (Cairo, Egypt), focused on data analysis with Excel, pivot tables, dashboards and SQL.
+Aspiring data analyst focused on Excel, pivot tables, KPIs and dashboards. Information Systems student at Delta University for Science and Technology, Cairo, and trainee in the EraaSoft Data Analysis program.
 
-## Highlights
-- **Charity CRM database (Basmat Khair):** MySQL 8 schema with ten linked tables and reporting views, covering donations and campaigns across Tanzania, Sudan and Egypt.
-- **Marketing analytics dashboard:** Excel dashboard built during the EraaSoft Data Analysis program.
-- **Operations & Accounts Manager, Tanzania:** accounts, budgets and operations for charity projects across two provinces.
+## Projects
+- **Marketing analytics dashboard** — Excel dashboard with pivot tables, KPIs and charts.
+- **Donation and budget tracking** — recording income and expenses and tracking donations against project budgets for a charity in Tanzania.
 
 ## Contact
 - LinkedIn: https://www.linkedin.com/in/omar-al-sharqawi-358719351/
