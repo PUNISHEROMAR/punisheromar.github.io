@@ -115,6 +115,9 @@ nav a:hover,nav a:focus-visible{color:var(--ink)}
 .pj p{margin:0 0 14px;max-width:58ch}
 .tags{display:flex;flex-wrap:wrap;gap:8px}
 .tags span{font-size:14px;border:1px solid var(--ink);padding:3px 10px}
+.steps{margin:0 0 14px;padding-inline-start:20px}.steps li{margin-bottom:6px}
+.finds{list-style:none;padding:14px 16px;margin:0 0 14px;background:var(--tint);border-inline-start:4px solid var(--red)}.finds li{margin:4px 0}.finds b{color:var(--red)}
+.note{font-size:15px;color:var(--mute)}
 .pic{background:var(--tint);aspect-ratio:4/3;position:relative;overflow:hidden}
 .pic svg{position:absolute;inset:0;width:100%;height:100%}
 @media(max-width:760px){.pj{grid-template-columns:1fr}.pj:nth-child(even) .pic{order:0}}
@@ -126,9 +129,20 @@ nav a:hover,nav a:focus-visible{color:var(--ink)}
     <article class="pj">
       <div>
         <h3>Marketing analytics dashboard</h3>
-        <p>An Excel dashboard built during the EraaSoft Data Analysis program that brings marketing data into one view of the key performance indicators.</p>
-        <p>I prepared the raw data, summarised it with pivot tables, calculated the KPIs and presented them in charts so a manager can read the picture at a glance.</p>
-        <div class="tags"><span>Excel</span><span>Pivot tables</span><span>Charts</span><span>KPIs</span></div>
+        <p>For the EraaSoft Data Analysis program I analysed a marketing dataset of <strong>100,000 rows and 36 columns</strong>: ad campaigns across 9 countries and 8 platforms, January 2024 to December 2025. The question: is the ad spend paying off, and where?</p>
+        <ol class="steps">
+          <li><b>Prep and KPIs.</b> Explored the columns, set up named ranges and built 15 KPIs with formulas (ROAS, CTR, CPC, CPA, CPM, AOV and more).</li>
+          <li><b>Analysis.</b> Pivot tables and SUMIFS breakdowns by platform, country, month, audience and device.</li>
+          <li><b>Dashboard.</b> One page with 15 KPI cards and 6 charts, fully formula-driven, so it updates when the data changes.</li>
+        </ol>
+        <ul class="finds">
+          <li>Every $1 spent returned <b>$1.60</b> on average.</li>
+          <li>Google Ads led on spend and revenue; YouTube took <b>$1.84M</b> and returned only <b>$0.27M</b>.</li>
+          <li>Remarketing audiences returned about <b>4×</b> their spend; cold audiences about half.</li>
+          <li>Mobile took <b>75%</b> of spend and drove <b>78%</b> of conversions.</li>
+        </ul>
+        <p class="note">While checking the numbers I caught a count error (the header row was being counted as a campaign) and fixed it.</p>
+        <div class="tags"><span>Excel</span><span>Pivot tables</span><span>SUMIFS</span><span>Named ranges</span><span>KPIs</span><span>Charts</span></div>
       </div>
       <div class="pic" id="dash" aria-label="Sketch of a dashboard with KPI tiles and a bar chart">
         <svg viewBox="0 0 400 300">
