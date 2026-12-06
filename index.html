@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Omar Al-Sharqawi — Data Analyst</title>
+<meta name="description" content="Portfolio of Omar Al-Sharqawi, junior data analyst based in Egypt, open to remote roles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, clear, honest junior analyst; work speaks first
+   IDEA: an annual report cover; Omar's career is the report
+   PICTURE: a giant vermilion bar chart bleeding off the hero's edge, bars rising as the page loads
+   COLOUR and TYPE: white, black, vermilion #ff4a1c; night vermilion on #120d0b; Sofia Sans Condensed 800 + Instrument Sans
+   LAYOUT: hero cover, then report sections: about, skills, projects, experience, education, contact */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#111111,#f4ece8);--mute:light-dark(#5b5552,#b3a7a1);--red:light-dark(#ff4a1c,#ff6a43);--line:light-dark(#e6e1de,#2c2320);--tint:light-dark(#fff1ec,#1f1512)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,6vw,52px)}
+.band{padding:clamp(40px,6vw,88px) max(5vw,18px)}
+.wrap{max-width:1180px;margin:0 auto}
+a{color:inherit}
+.lbl{color:var(--red);font-weight:600;font-size:15px;margin:0 0 10px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,18px);flex-wrap:wrap}
+nav b{font:800 22px "Sofia Sans Condensed",sans-serif;margin-inline-end:auto}
+nav a{text-decoration:none;font-size:15px;color:var(--mute);padding:6px 0}
+nav a:hover,nav a:focus-visible{color:var(--ink)}
+@media(max-width:600px){nav .links{display:none}}
+.hero{position:relative;overflow:hidden;min-height:min(86svh,760px);display:grid;align-items:end;padding-bottom:clamp(40px,6vw,80px)}
+.chart{position:absolute;inset:0 0 0 auto;width:min(62vw,760px);display:flex;align-items:flex-end;gap:clamp(6px,1.2vw,14px);padding-inline-start:10px;transform:translateX(8%)}
+.chart i{flex:1;background:var(--red);height:var(--h);transform-origin:bottom;animation:rise 1.2s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d)}
+.chart i:nth-child(odd){opacity:.9}
+@keyframes rise{from{transform:scaleY(0)}}
+.hero .wrap{position:relative;width:100%}
+.hero h1{font-size:clamp(46px,12vw,150px);max-width:8ch;mix-blend-mode:normal}
+.role{font:800 clamp(24px,4vw,40px)/1.1 "Sofia Sans Condensed",sans-serif;margin:14px 0 18px}
+.pitch{max-width:46ch;font-size:clamp(17px,2vw,20px);color:var(--ink);background:var(--bg);padding:4px 0}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border:2px solid var(--ink);text-decoration:none;font-weight:600;background:var(--bg)}
+.btn.p{background:var(--ink);color:var(--bg)}
+.btn:hover,.btn:focus-visible{background:var(--red);border-color:var(--red);color:#fff;outline:none}
+@media(max-width:700px){.chart{width:100%;height:42%;top:auto;transform:none;opacity:.95}.hero{align-items:start;padding-top:40px;min-height:640px}}
+</style>
+<nav><div class="wrap"><b>Omar Al-Sharqawi</b><span class="links"><a href="#about">About</a> &nbsp; <a href="#projects">Projects</a> &nbsp; <a href="#experience">Experience</a> &nbsp; <a href="#contact">Contact</a></span></div></nav>
+
+<header class="band hero">
+  <div class="chart" aria-hidden="true">
+    <i style="--h:28%;--d:.05s"></i><i style="--h:36%;--d:.1s"></i><i style="--h:33%;--d:.15s"></i><i style="--h:47%;--d:.2s"></i>
+    <i style="--h:44%;--d:.25s"></i><i style="--h:58%;--d:.3s"></i><i style="--h:66%;--d:.35s"></i><i style="--h:62%;--d:.4s"></i>
+    <i style="--h:78%;--d:.45s"></i><i style="--h:92%;--d:.5s"></i>
+  </div>
+  <div class="wrap">
+    <h1>Omar Al&#8209;Sharqawi</h1>
+    <p class="role">Data Analyst · Excel · Pivot Tables · Dashboards</p>
+    <p class="pitch">Information Systems student at Delta University, based in Cairo. I turn messy records into clean databases, clear dashboards and decisions. Open to remote, hybrid and on-site roles.</p>
+    <div class="cta"><a class="btn p" href="#projects">See my work</a><a class="btn" href="#contact">Contact me</a></div>
+  </div>
+</header>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,72px);align-items:start}
+.about p{margin:0 0 14px;font-size:18px;max-width:62ch}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink);margin-top:26px}
+.facts div{padding:16px 12px 0 0}
+.facts b{display:block;font:800 clamp(30px,4vw,44px)/1 "Sofia Sans Condensed",sans-serif;color:var(--red)}
+.facts span{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about"><div class="wrap about">
+  <div><p class="lbl">About</p><h2>From real-world operations to data.</h2></div>
+  <div>
+    <p>In Tanzania I worked as Operations &amp; Accounts Manager for a charity delivering water wells, mosques, Aqiqah and vow projects: I recorded income and expenses, tracked donations against project budgets and ran daily operations across two provinces. That work showed me how much depends on records being accurate and easy to read.</p>
+    <p>Before that I started in data entry, then spent over a year at Orange Egypt's call centre solving customer and technical issues. I also run a small remote graphic design practice. Today I study Information Systems and train in data analysis, building databases and dashboards that make information useful.</p>
+    <div class="facts">
+      <div><b>4</b><span>Roles since 2023</span></div>
+      <div><b>2</b><span>Provinces run in Tanzania</span></div>
+      <div><b>10</b><span>Linked tables in that schema</span></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:2px solid var(--ink);margin-top:28px}
+.sk{padding:20px 18px 20px 0;border-bottom:1px solid var(--line)}
+.sk h3{font-size:26px;margin-bottom:8px}
+.sk ul{list-style:none;padding:0;margin:0;color:var(--mute);font-size:16px}
+.sk li::before{content:"";display:inline-block;width:8px;height:8px;background:var(--red);margin-inline-end:10px}
+@media(max-width:860px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.skills{grid-template-columns:1fr}}
+</style>
+<section class="band" style="background:var(--tint)"><div class="wrap">
+  <p class="lbl">Skills</p><h2>The toolkit.</h2>
+  <div class="skills">
+    <div class="sk"><h3>Analysis</h3><ul><li>Microsoft Excel</li><li>Pivot tables</li><li>Excel dashboards</li><li>Data visualization</li></ul></div>
+    <div class="sk"><h3>Databases</h3><ul><li>SQL / MySQL 8</li><li>Schema design</li><li>Reporting views</li></ul></div>
+    <div class="sk"><h3>Business</h3><ul><li>Accounts and budgets</li><li>Operations</li><li>Customer and technical support</li><li>Data entry</li></ul></div>
+    <div class="sk"><h3>Also</h3><ul><li>Graphic design</li><li>AutoCAD</li><li>Arabic and English</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+.proj{display:grid;gap:clamp(36px,5vw,64px);margin-top:34px}
+.pj{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(22px,4vw,56px);align-items:center;border-top:2px solid var(--ink);padding-top:26px}
+.pj:nth-child(even) .pic{order:-1}
+.pj h3{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
+.pj p{margin:0 0 14px;max-width:58ch}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-size:14px;border:1px solid var(--ink);padding:3px 10px}
+.pic{background:var(--tint);aspect-ratio:4/3;position:relative;overflow:hidden}
+.pic svg{position:absolute;inset:0;width:100%;height:100%}
+@media(max-width:760px){.pj{grid-template-columns:1fr}.pj:nth-child(even) .pic{order:0}}
+</style>
+<section class="band" id="projects"><div class="wrap">
+  <p class="lbl">Projects</p><h2>Selected work.</h2>
+  <div class="proj">
+
+    <article class="pj">
+      <div>
+        <h3>Charity CRM database — "Basmat Khair"</h3>
+        <p>A complete CRM database for a charitable organization that manages livestock donations and general campaigns across Tanzania, Sudan and Egypt.</p>
+        <p>Ten interconnected tables keep donors, donations, campaigns and beneficiaries consistent. Two donation types share one unified structure, and SQL views produce ready-made reports.</p>
+        <div class="tags"><span>MySQL 8</span><span>Schema design</span><span>SQL views</span><span>Reporting</span></div>
+      </div>
+      <div class="pic" aria-label="Diagram of linked database tables">
+        <svg viewBox="0 0 400 300" fill="none">
+          <g stroke="currentColor" stroke-width="2" style="color:var(--ink)">
+            <path d="M120 80H200M200 80V150H280M120 80V200H200M280 150V230" />
+          </g>
+          <g font-family="Instrument Sans,sans-serif" font-size="13" font-weight="600">
+            <rect x="30" y="55" width="110" height="50" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/><text x="85" y="85" text-anchor="middle" fill="var(--ink)">donors</text>
+            <rect x="170" y="125" width="130" height="50" fill="var(--red)"/><text x="235" y="155" text-anchor="middle" fill="#fff">donations</text>
+            <rect x="150" y="185" width="110" height="44" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/><text x="205" y="212" text-anchor="middle" fill="var(--ink)">campaigns</text>
+            <rect x="240" y="40" width="120" height="44" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/><text x="300" y="67" text-anchor="middle" fill="var(--ink)">countries</text>
+            <rect x="250" y="230" width="120" height="44" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/><text x="310" y="257" text-anchor="middle" fill="var(--ink)">report views</text>
+          </g>
+          <path d="M300 84V125" stroke="var(--ink)" stroke-width="2"/>
+        </svg>
+      </div>
+    </article>
+
+    <article class="pj">
+      <div>
+        <h3>Marketing analytics dashboard</h3>
+        <p>An Excel dashboard built during the EraaSoft Data Analysis program (group C-61) that brings marketing data into one view of the key performance indicators.</p>
+        <p>The task covered preparing the raw data, calculating the KPIs and presenting them so a manager can read the picture at a glance.</p>
+        <div class="tags"><span>Excel</span><span>Dashboards</span><span>Marketing KPIs</span></div>
+      </div>
+      <div class="pic" aria-label="Sketch of a dashboard with KPI tiles and a bar chart">
+        <svg viewBox="0 0 400 300">
+          <rect x="24" y="24" width="110" height="60" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/>
+          <rect x="145" y="24" width="110" height="60" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/>
+          <rect x="266" y="24" width="110" height="60" fill="var(--red)"/>
+          <g fill="var(--ink)"><rect x="40" y="42" width="50" height="8"/><rect x="161" y="42" width="60" height="8"/><rect x="40" y="58" width="30" height="12"/><rect x="161" y="58" width="40" height="12"/></g>
+          <g fill="#fff"><rect x="282" y="42" width="55" height="8"/><rect x="282" y="58" width="45" height="12"/></g>
+          <line x1="24" y1="270" x2="376" y2="270" stroke="var(--ink)" stroke-width="2"/>
+          <g fill="var(--ink)"><rect x="44" y="190" width="34" height="80"/><rect x="96" y="160" width="34" height="110"/><rect x="148" y="200" width="34" height="70"/><rect x="200" y="140" width="34" height="130"/><rect x="252" y="170" width="34" height="100"/></g>
+          <rect x="304" y="112" width="34" height="158" fill="var(--red)"/>
+        </svg>
+      </div>
+    </article>
+
+    <article class="pj">
+      <div>
+        <h3>Charity project accounts — Tanzania</h3>
+        <p>Field experience, not a course task: as Operations &amp; Accounts Manager I kept the accounts of a charity running water wells, Aqiqah sheep, vows and mosque projects, working directly with the country manager.</p>
+        <p>I recorded income and expenses, tracked donations against project budgets, and supervised livestock inventory and procurement, which taught me to keep records clean and report clearly to the people who fund the work.</p>
+        <div class="tags"><span>Accounting</span><span>Record keeping</span><span>Reporting</span></div>
+      </div>
+      <div class="pic" aria-label="Simple ledger illustration">
+        <svg viewBox="0 0 400 300">
+          <rect x="60" y="30" width="280" height="240" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/>
+          <rect x="60" y="30" width="280" height="44" fill="var(--ink)"/>
+          <g stroke="var(--line)" stroke-width="2"><path d="M60 114H340M60 154H340M60 194H340M60 234H340M230 74V270"/></g>
+          <g fill="var(--mute)"><rect x="78" y="90" width="110" height="8"/><rect x="78" y="130" width="90" height="8"/><rect x="78" y="170" width="120" height="8"/><rect x="78" y="210" width="80" height="8"/></g>
+          <g fill="var(--ink)"><rect x="262" y="90" width="58" height="8"/><rect x="272" y="130" width="48" height="8"/><rect x="252" y="170" width="68" height="8"/></g>
+          <rect x="246" y="206" width="78" height="16" fill="var(--red)"/>
+        </svg>
+      </div>
+    </article>
+
+  </div>
+</div></section>
+
+<style>
+.tl{margin-top:30px;border-top:2px solid var(--ink)}
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px;padding:24px 0;border-bottom:1px solid var(--line)}
+.job h3{font-size:28px}
+.job .where{color:var(--mute);font-size:15px;margin-top:6px}
+.job p{margin:0;max-width:62ch}
+@media(max-width:700px){.job{grid-template-columns:1fr;gap:8px}}
+</style>
+<section class="band" id="experience" style="background:var(--tint)"><div class="wrap">
+  <p class="lbl">Experience and education</p><h2>The record.</h2>
+  <div class="tl">
+    <div class="job"><div><h3>Operations &amp; Accounts Manager</h3><div class="where">Charity organization · Tanzania · Jul 2025 – Oct 2026</div></div>
+      <p>Worked directly with the country manager on water wells, mosques, Aqiqah and vow projects. Recorded income and expenses, tracked donations against project budgets, and managed daily operations, staff, assets, livestock inventory and procurement across two provinces.</p></div>
+    <div class="job"><div><h3>Graphic Design Artist</h3><div class="where">Self-employed · Remote · Jul 2024 – present</div></div>
+      <p>Designing images, templates and logos for clients.</p></div>
+    <div class="job"><div><h3>Call Centre Agent</h3><div class="where">Orange Egypt · Jan 2024 – Apr 2025</div></div>
+      <p>Handled customer inquiries, technical troubleshooting and account changes, recorded every interaction accurately and followed open issues until they were resolved.</p></div>
+    <div class="job"><div><h3>Data Entry Clerk</h3><div class="where">Future Computer Office · Jan 2023 – Sep 2023</div></div>
+      <p>Entered and updated customer data accurately, maintained confidential records and contacted customers to complete missing details.</p></div>
+    <div class="job"><div><h3>Information Systems</h3><div class="where">Delta University for Science and Technology</div></div>
+      <p>Studying how organizations collect, store and use information, alongside the EraaSoft Data Analysis program (group C-61).</p></div>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--red);color:#fff}
+.contact h2{font-size:clamp(44px,9vw,110px);max-width:12ch}
+.contact p{font-size:19px;max-width:52ch;margin:18px 0 26px}
+.links2{display:flex;flex-wrap:wrap;gap:12px}
+.links2 a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:2px solid #fff;color:#fff;text-decoration:none;font-weight:600}
+.links2 a:hover,.links2 a:focus-visible{background:#fff;color:#111;outline:none}
+footer{padding:22px max(5vw,18px);font-size:14px;color:var(--mute)}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+  <h2>Let's work together.</h2>
+  <p>Looking for a remote junior data analyst role, or an on-site role in Egypt. I also take freelance data and Excel work.</p>
+  <div class="links2" id="links"></div>
+</div></section>
+<footer><div class="wrap">© 2026 Omar Al-Sharqawi · Egypt</div></footer>
+
+<script>
+{
+  // Contact links: fill these in and they appear automatically
+  const CONTACT = [
+    { label: 'Email', href: '' },     // e.g. mailto:name@example.com
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/omar-al-sharqawi-358719351/' },  // e.g. https://www.linkedin.com/in/...
+    { label: 'GitHub', href: '' },    // e.g. https://github.com/...
+    { label: 'WhatsApp', href: '' }   // e.g. https://wa.me/20...
+  ];
+  const box = document.getElementById('links');
+  const live = CONTACT.filter(c => c.href);
+  if (!live.length) {
+    const a = document.createElement('a'); a.href = '#about'; a.textContent = 'Contact details coming soon'; box.append(a);
+  }
+  live.forEach(c => { const a = document.createElement('a'); a.href = c.href; a.textContent = c.label; a.target = '_blank'; a.rel = 'noopener'; box.append(a); });
+}
+</script>
+</body>
+</html>
